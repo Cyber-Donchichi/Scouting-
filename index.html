@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scouting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Scouting</h1>
+    <p>Deploy by Mr.Abubakar</p>
+
+    <div class="link-input">
+      <textarea id="linkInput" placeholder="Enter one link per line"></textarea>
+      <button id="saveLinks">Save Links</button>
+    </div>
+
+    <div class="links-list">
+      <h2>Saved Links</h2>
+      <ul id="linksUl"></ul>
+    </div>
+
+    <div class="viewer hidden" id="viewer">
+      <div class="viewer-header">
+        <button id="closeViewer" class="close-btn">✖</button>
+        <button id="nextLink" class="next-btn">Next ▶</button>
+      </div>
+      <iframe id="iframeDisplay"></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
